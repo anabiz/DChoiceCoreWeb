@@ -47,8 +47,8 @@ const HiringProcess = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {steps.map((step, index) => (
             <div key={index} className="bg-white dark:bg-gray-dark p-8 rounded-lg shadow-md text-center">
-              <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
-                <span className="text-2xl font-bold text-primary">{step.number}</span>
+              <div className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6" style={{ backgroundColor: 'rgba(243, 92, 122, 0.1)' }}>
+                <span className="text-2xl font-bold" style={{ color: '#F35C7A' }}>{step.number}</span>
               </div>
               <h3 className="text-xl font-semibold text-black dark:text-white mb-4">
                 {step.title}
@@ -68,7 +68,10 @@ const HiringProcess = () => {
             <p className="text-body-color dark:text-body-color-dark mb-6">
               Our recruitment team is here to help you through the process.
             </p>
-            <button className="bg-primary text-white px-8 py-3 rounded-lg font-medium hover:bg-primary/90 transition-colors">
+            <button
+              style={{ backgroundColor: '#F35C7A' }}
+              className="text-white px-8 py-3 rounded-lg font-medium hover:opacity-90 transition-opacity"
+            >
               Contact Recruitment
             </button>
           </div>

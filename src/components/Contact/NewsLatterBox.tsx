@@ -1,9 +1,75 @@
-"use client";
+"use client"
 
-import { useTheme } from "next-themes";
+import { useTheme } from "next-themes"
+import { useState } from "react"
+import { useToast } from "@/hooks/use-toast"
 
 const NewsLatterBox = () => {
-  const { theme } = useTheme();
+  const { theme } = useTheme()
+  const { toast } = useToast()
+  console.log("[v0] NewsLatter toast hook initialized:", toast)
+  
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+  })
+  const [isSubmitting, setIsSubmitting] = useState(false)
+
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value,
+    })
+  }
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault()
+    setIsSubmitting(true)
+    
+    console.log("[v0] Newsletter form submitted with data:", formData)
+
+    try {
+      const response = await fetch(
+        "https://api.dchoicemart.com/api/v2/Subscribe/insights",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(formData),
+        }
+      )
+
+      const data = await response.json()
+      console.log("[v0] Newsletter API response:", data)
+
+      if (data.success) {
+        console.log("[v0] Showing success toast for newsletter")
+        toast({
+          title: "Success!",
+          description: data.message || "Successfully subscribed to insights!",
+        })
+        setFormData({
+          name: "",
+          email: "",
+        })
+      } else {
+        console.log("[v0] Showing error toast for newsletter")
+        toast({
+          title: "Error",
+          description: data.message || "Something went wrong. Please try again.",
+        })
+      }
+    } catch (error) {
+      console.log("[v0] Newsletter error caught:", error)
+      toast({
+        title: "Error",
+        description: "Failed to subscribe. Please try again later.",
+      })
+    } finally {
+      setIsSubmitting(false)
+    }
+  }
 
   return (
     <div className="shadow-three dark:bg-gray-dark relative z-10 rounded-lg bg-white p-8 sm:p-11 lg:p-8 xl:p-11">
@@ -11,40 +77,44 @@ const NewsLatterBox = () => {
         Stay Updated with Technology Insights
       </h3>
       <p className="border-body-color/25 text-body-color mb-11 border-b pb-11 text-base leading-relaxed dark:border-white/25">
-        Get the latest updates on AI, cloud computing, cybersecurity, and digital transformation trends delivered to your inbox.
+        Get the latest updates on AI, cloud computing, cybersecurity, and digital transformation trends delivered to
+        your inbox.
       </p>
-      <div>
+      <form onSubmit={handleSubmit}>
         <input
           type="text"
           name="name"
+          value={formData.name}
+          onChange={handleChange}
+          required
           placeholder="Enter your name"
           className="border-stroke text-body-color focus:border-primary dark:text-body-color-dark dark:shadow-two dark:focus:border-primary mb-4 w-full rounded-lg border bg-[#f8f8f8] px-6 py-3 text-base outline-hidden dark:border-transparent dark:bg-[#2C303B] dark:focus:shadow-none"
         />
         <input
           type="email"
           name="email"
+          value={formData.email}
+          onChange={handleChange}
+          required
           placeholder="Enter your email"
           className="border-stroke text-body-color focus:border-primary dark:text-body-color-dark dark:shadow-two dark:focus:border-primary mb-4 w-full rounded-lg border bg-[#f8f8f8] px-6 py-3 text-base outline-hidden dark:border-transparent dark:bg-[#2C303B] dark:focus:shadow-none"
         />
-        <input
+        <button
           type="submit"
-          value="Subscribe to Insights"
-          className="bg-primary shadow-submit hover:bg-primary/90 dark:shadow-submit-dark mb-5 flex w-full cursor-pointer items-center justify-center rounded-lg px-9 py-4 text-base font-medium text-white duration-300"
-        />
+          disabled={isSubmitting}
+          className="shadow-submit dark:shadow-submit-dark mb-5 flex w-full cursor-pointer items-center justify-center rounded-lg px-9 py-4 text-base font-medium text-white duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+          style={{ backgroundColor: "#F35C7A" }}
+        >
+          {isSubmitting ? "Subscribing..." : "Subscribe to Insights"}
+        </button>
         <p className="text-body-color dark:text-body-color-dark text-center text-base leading-relaxed">
           We respect your privacy. No spam, just valuable technology insights.
         </p>
-      </div>
+      </form>
 
       <div>
         <span className="absolute top-7 left-2">
-          <svg
-            width="57"
-            height="65"
-            viewBox="0 0 57 65"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
+          <svg width="57" height="65" viewBox="0 0 57 65" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               opacity="0.5"
               d="M0.407629 15.9573L39.1541 64.0714L56.4489 0.160793L0.407629 15.9573Z"
@@ -59,28 +129,15 @@ const NewsLatterBox = () => {
                 y2="15.3509"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                  stopOpacity="0.62"
-                />
-                <stop
-                  offset="1"
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                  stopOpacity="0"
-                />
+                <stop stopColor={theme === "light" ? "#F35C7A" : "#fff"} stopOpacity="0.62" />
+                <stop offset="1" stopColor={theme === "light" ? "#F35C7A" : "#fff"} stopOpacity="0" />
               </linearGradient>
             </defs>
           </svg>
         </span>
 
         <span className="absolute bottom-24 left-1.5">
-          <svg
-            width="39"
-            height="32"
-            viewBox="0 0 39 32"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
+          <svg width="39" height="32" viewBox="0 0 39 32" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               opacity="0.5"
               d="M14.7137 31.4215L38.6431 4.24115L6.96581e-07 0.624124L14.7137 31.4215Z"
@@ -95,28 +152,15 @@ const NewsLatterBox = () => {
                 y2="10.2511"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                  stopOpacity="0.62"
-                />
-                <stop
-                  offset="1"
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                  stopOpacity="0"
-                />
+                <stop stopColor={theme === "light" ? "#F35C7A" : "#fff"} stopOpacity="0.62" />
+                <stop offset="1" stopColor={theme === "light" ? "#F35C7A" : "#fff"} stopOpacity="0" />
               </linearGradient>
             </defs>
           </svg>
         </span>
 
         <span className="absolute top-[140px] right-2">
-          <svg
-            width="38"
-            height="38"
-            viewBox="0 0 38 38"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
+          <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               opacity="0.5"
               d="M10.6763 35.3091C23.3976 41.6367 38.1681 31.7045 37.107 17.536C36.1205 4.3628 21.9407 -3.46901 10.2651 2.71063C-2.92254 9.69061 -2.68321 28.664 10.6763 35.3091Z"
@@ -131,28 +175,15 @@ const NewsLatterBox = () => {
                 y2="26.7564"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                  stopOpacity="0.62"
-                />
-                <stop
-                  offset="1"
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                  stopOpacity="0"
-                />
+                <stop stopColor={theme === "light" ? "#F35C7A" : "#fff"} stopOpacity="0.62" />
+                <stop offset="1" stopColor={theme === "light" ? "#F35C7A" : "#fff"} stopOpacity="0" />
               </linearGradient>
             </defs>
           </svg>
         </span>
 
         <span className="absolute top-0 right-0">
-          <svg
-            width="162"
-            height="91"
-            viewBox="0 0 162 91"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
+          <svg width="162" height="91" viewBox="0 0 162 91" fill="none" xmlns="http://www.w3.org/2000/svg">
             <g opacity="0.3">
               <path
                 opacity="0.45"
@@ -184,15 +215,8 @@ const NewsLatterBox = () => {
                 y2="237.617"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop
-                  offset="0.328125"
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                />
-                <stop
-                  offset="1"
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                  stopOpacity="0"
-                />
+                <stop offset="0.328125" stopColor={theme === "light" ? "#F35C7A" : "#fff"} />
+                <stop offset="1" stopColor={theme === "light" ? "#F35C7A" : "#fff"} stopOpacity="0" />
               </linearGradient>
               <linearGradient
                 id="paint1_linear_1028_603"
@@ -202,15 +226,8 @@ const NewsLatterBox = () => {
                 y2="212.617"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop
-                  offset="0.328125"
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                />
-                <stop
-                  offset="1"
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                  stopOpacity="0"
-                />
+                <stop offset="0.328125" stopColor={theme === "light" ? "#F35C7A" : "#fff"} />
+                <stop offset="1" stopColor={theme === "light" ? "#F35C7A" : "#fff"} stopOpacity="0" />
               </linearGradient>
               <linearGradient
                 id="paint2_linear_1028_603"
@@ -220,15 +237,8 @@ const NewsLatterBox = () => {
                 y2="221.617"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop
-                  offset="0.328125"
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                />
-                <stop
-                  offset="1"
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                  stopOpacity="0"
-                />
+                <stop offset="0.328125" stopColor={theme === "light" ? "#F35C7A" : "#fff"} />
+                <stop offset="1" stopColor={theme === "light" ? "#F35C7A" : "#fff"} stopOpacity="0" />
               </linearGradient>
               <linearGradient
                 id="paint3_linear_1028_603"
@@ -238,22 +248,15 @@ const NewsLatterBox = () => {
                 y2="188.617"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop
-                  offset="0.328125"
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                />
-                <stop
-                  offset="1"
-                  stopColor={theme === "light" ? "#F35C7A" : "#fff"}
-                  stopOpacity="0"
-                />
+                <stop offset="0.328125" stopColor={theme === "light" ? "#F35C7A" : "#fff"} />
+                <stop offset="1" stopColor={theme === "light" ? "#F35C7A" : "#fff"} stopOpacity="0" />
               </linearGradient>
             </defs>
           </svg>
         </span>
       </div>
     </div>
-  );
-};
+  )
+}
 
-export default NewsLatterBox;
+export default NewsLatterBox

@@ -1,24 +1,20 @@
-"use client";
+import type React from "react"
+import Footer from "@/src/components/Footer"
+import Header from "@/src/components/Header"
+import ScrollToTop from "@/src/components/ScrollToTop"
+import { Inter } from 'next/font/google'
+import "../styles/index.css"
+import { Toaster } from "@/components11/ui/toaster"
 
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
-import ScrollToTop from "@/components/ScrollToTop";
-import { Inter } from "next/font/google";
-import "../styles/index.css";
-
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({ subsets: ["latin"] })
 
 export default function RootLayout({
   children,
 }: {
-  children: React.ReactNode;
+  children: React.ReactNode
 }) {
   return (
     <html suppressHydrationWarning lang="en">
-      {/*
-        <head /> will contain the components returned by the nearest parent
-        head.js. Find out more at https://beta.nextjs.org/docs/api-reference/file-conventions/head
-      */}
       <head />
 
       <body className={`bg-[#FCFCFC] dark:bg-black ${inter.className}`}>
@@ -27,11 +23,11 @@ export default function RootLayout({
           {children}
           <Footer />
           <ScrollToTop />
+          <Toaster />
         </Providers>
       </body>
     </html>
-  );
+  )
 }
 
-import { Providers } from "./providers";
-
+import { Providers } from "./providers"

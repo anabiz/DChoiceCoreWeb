@@ -1,12 +1,11 @@
-import Link from "next/link";
-
-import { Metadata } from "next";
+import Link from "next/link"
+import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Error Page | Free Next.js Template for Startup and SaaS",
   description: "This is Error Page for Startup Nextjs Template",
   // other metadata
-};
+}
 
 const ErrorPage = () => {
   return (
@@ -36,13 +35,7 @@ const ErrorPage = () => {
                       stroke="url(#paint1_linear_116:1137)"
                       strokeWidth="3"
                     />
-                    <circle
-                      opacity="0.8"
-                      cx="227.5"
-                      cy="81.5"
-                      r="68.5"
-                      fill="#4A6CF7"
-                    />
+                    <circle opacity="0.8" cx="227.5" cy="81.5" r="68.5" fill="#F35C7A" />
                     <mask
                       id="mask0_116:1137"
                       style={{ maskType: "alpha" }}
@@ -52,29 +45,12 @@ const ErrorPage = () => {
                       width="137"
                       height="137"
                     >
-                      <circle
-                        opacity="0.8"
-                        cx="227.5"
-                        cy="81.5"
-                        r="68.5"
-                        fill="#4A6CF7"
-                      />
+                      <circle opacity="0.8" cx="227.5" cy="81.5" r="68.5" fill="#F35C7A" />
                     </mask>
                     <g mask="url(#mask0_116:1137)">
-                      <circle
-                        opacity="0.8"
-                        cx="227.5"
-                        cy="81.5"
-                        r="68.5"
-                        fill="url(#paint2_radial_116:1137)"
-                      />
+                      <circle opacity="0.8" cx="227.5" cy="81.5" r="68.5" fill="url(#paint2_radial_116:1137)" />
                       <g opacity="0.8" filter="url(#filter0_f_116:1137)">
-                        <circle
-                          cx="233.543"
-                          cy="49.2645"
-                          r="28.2059"
-                          fill="white"
-                        />
+                        <circle cx="233.543" cy="49.2645" r="28.2059" fill="white" />
                       </g>
                     </g>
                     <path
@@ -94,16 +70,8 @@ const ErrorPage = () => {
                         colorInterpolationFilters="sRGB"
                       >
                         <feFlood floodOpacity="0" result="BackgroundImageFix" />
-                        <feBlend
-                          mode="normal"
-                          in="SourceGraphic"
-                          in2="BackgroundImageFix"
-                          result="shape"
-                        />
-                        <feGaussianBlur
-                          stdDeviation="15"
-                          result="effect1_foregroundBlur_116:1137"
-                        />
+                        <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+                        <feGaussianBlur stdDeviation="15" result="effect1_foregroundBlur_116:1137" />
                       </filter>
                       <linearGradient
                         id="paint0_linear_116:1137"
@@ -113,8 +81,8 @@ const ErrorPage = () => {
                         y2="27.0837"
                         gradientUnits="userSpaceOnUse"
                       >
-                        <stop stopColor="#4A6CF7" stopOpacity="0" />
-                        <stop offset="1" stopColor="#4A6CF7" />
+                        <stop stopColor="#F35C7A" stopOpacity="0" />
+                        <stop offset="1" stopColor="#F35C7A" />
                       </linearGradient>
                       <linearGradient
                         id="paint1_linear_116:1137"
@@ -124,8 +92,8 @@ const ErrorPage = () => {
                         y2="-2.91631"
                         gradientUnits="userSpaceOnUse"
                       >
-                        <stop stopColor="#4A6CF7" stopOpacity="0" />
-                        <stop offset="1" stopColor="#4A6CF7" />
+                        <stop stopColor="#F35C7A" stopOpacity="0" />
+                        <stop offset="1" stopColor="#F35C7A" />
                       </linearGradient>
                       <radialGradient
                         id="paint2_radial_116:1137"
@@ -145,12 +113,12 @@ const ErrorPage = () => {
                   Sorry, the page can’t be found
                 </h3>
                 <p className="mb-10 text-base font-medium leading-relaxed text-body-color sm:text-lg sm:leading-relaxed">
-                  The page you were looking for appears to have been moved,
-                  deleted or does not exist.
+                  The page you were looking for appears to have been moved, deleted or does not exist.
                 </p>
                 <Link
                   href="/"
-                  className="px-8 py-3 text-base font-bold text-white duration-300 rounded-md bg-primary shadow-signUp hover:bg-white hover:text-primary md:px-9 lg:px-8 xl:px-9"
+                  className="px-8 py-3 text-base font-bold text-white duration-300 rounded-md shadow-signUp md:px-9 lg:px-8 xl:px-9"
+                  style={{ backgroundColor: "#F35C7A" }}
                 >
                   Back to Homepage
                 </Link>
@@ -159,13 +127,7 @@ const ErrorPage = () => {
           </div>
         </div>
         <div className="absolute bottom-0 left-0 z-[-1] hidden sm:block">
-          <svg
-            width="406"
-            height="286"
-            viewBox="0 0 406 286"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
+          <svg width="406" height="286" viewBox="0 0 406 286" fill="none" xmlns="http://www.w3.org/2000/svg">
             <g opacity="0.5">
               <rect
                 opacity="0.5"
@@ -239,8 +201,8 @@ const ErrorPage = () => {
                 y2="131.859"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" stopOpacity="0" />
-                <stop offset="1" stopColor="#4A6CF7" />
+                <stop stopColor="#F35C7A" stopOpacity="0" />
+                <stop offset="1" stopColor="#F35C7A" />
               </linearGradient>
               <linearGradient
                 id="paint1_linear_116:1140"
@@ -250,8 +212,8 @@ const ErrorPage = () => {
                 y2="145.47"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" />
-                <stop offset="1" stopColor="#4A6CF7" stopOpacity="0" />
+                <stop stopColor="#F35C7A" />
+                <stop offset="1" stopColor="#F35C7A" stopOpacity="0" />
               </linearGradient>
               <linearGradient
                 id="paint2_linear_116:1140"
@@ -261,8 +223,8 @@ const ErrorPage = () => {
                 y2="125.507"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" stopOpacity="0" />
-                <stop offset="1" stopColor="#4A6CF7" />
+                <stop stopColor="#F35C7A" stopOpacity="0" />
+                <stop offset="1" stopColor="#F35C7A" />
               </linearGradient>
               <linearGradient
                 id="paint3_linear_116:1140"
@@ -272,8 +234,8 @@ const ErrorPage = () => {
                 y2="143.95"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" />
-                <stop offset="1" stopColor="#4A6CF7" stopOpacity="0" />
+                <stop stopColor="#F35C7A" />
+                <stop offset="1" stopColor="#F35C7A" stopOpacity="0" />
               </linearGradient>
               <linearGradient
                 id="paint4_linear_116:1140"
@@ -283,8 +245,8 @@ const ErrorPage = () => {
                 y2="116.426"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" stopOpacity="0" />
-                <stop offset="1" stopColor="#4A6CF7" />
+                <stop stopColor="#F35C7A" stopOpacity="0" />
+                <stop offset="1" stopColor="#F35C7A" />
               </linearGradient>
               <linearGradient
                 id="paint5_linear_116:1140"
@@ -294,8 +256,8 @@ const ErrorPage = () => {
                 y2="249.947"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" />
-                <stop offset="1" stopColor="#4A6CF7" stopOpacity="0" />
+                <stop stopColor="#F35C7A" />
+                <stop offset="1" stopColor="#F35C7A" stopOpacity="0" />
               </linearGradient>
               <linearGradient
                 id="paint6_linear_116:1140"
@@ -305,8 +267,8 @@ const ErrorPage = () => {
                 y2="148.369"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" stopOpacity="0" />
-                <stop offset="1" stopColor="#4A6CF7" />
+                <stop stopColor="#F35C7A" stopOpacity="0" />
+                <stop offset="1" stopColor="#F35C7A" />
               </linearGradient>
               <linearGradient
                 id="paint7_linear_116:1140"
@@ -316,8 +278,8 @@ const ErrorPage = () => {
                 y2="168.552"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" />
-                <stop offset="1" stopColor="#4A6CF7" stopOpacity="0" />
+                <stop stopColor="#F35C7A" />
+                <stop offset="1" stopColor="#F35C7A" stopOpacity="0" />
               </linearGradient>
               <linearGradient
                 id="paint8_linear_116:1140"
@@ -327,8 +289,8 @@ const ErrorPage = () => {
                 y2="-29.8829"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" stopOpacity="0" />
-                <stop offset="1" stopColor="#4A6CF7" />
+                <stop stopColor="#F35C7A" stopOpacity="0" />
+                <stop offset="1" stopColor="#F35C7A" />
               </linearGradient>
               <linearGradient
                 id="paint9_linear_116:1140"
@@ -338,20 +300,14 @@ const ErrorPage = () => {
                 y2="34.2741"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" />
-                <stop offset="1" stopColor="#4A6CF7" stopOpacity="0" />
+                <stop stopColor="#F35C7A" />
+                <stop offset="1" stopColor="#F35C7A" stopOpacity="0" />
               </linearGradient>
             </defs>
           </svg>
         </div>
         <div className="absolute right-0 top-0 z-[-1] hidden sm:block">
-          <svg
-            width="406"
-            height="286"
-            viewBox="0 0 406 286"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
+          <svg width="406" height="286" viewBox="0 0 406 286" fill="none" xmlns="http://www.w3.org/2000/svg">
             <g opacity="0.5">
               <rect
                 opacity="0.5"
@@ -425,8 +381,8 @@ const ErrorPage = () => {
                 y2="129.859"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" stopOpacity="0" />
-                <stop offset="1" stopColor="#4A6CF7" />
+                <stop stopColor="#F35C7A" stopOpacity="0" />
+                <stop offset="1" stopColor="#F35C7A" />
               </linearGradient>
               <linearGradient
                 id="paint1_linear_116:1151"
@@ -436,8 +392,8 @@ const ErrorPage = () => {
                 y2="143.47"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" />
-                <stop offset="1" stopColor="#4A6CF7" stopOpacity="0" />
+                <stop stopColor="#F35C7A" />
+                <stop offset="1" stopColor="#F35C7A" stopOpacity="0" />
               </linearGradient>
               <linearGradient
                 id="paint2_linear_116:1151"
@@ -447,8 +403,8 @@ const ErrorPage = () => {
                 y2="123.507"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" stopOpacity="0" />
-                <stop offset="1" stopColor="#4A6CF7" />
+                <stop stopColor="#F35C7A" stopOpacity="0" />
+                <stop offset="1" stopColor="#F35C7A" />
               </linearGradient>
               <linearGradient
                 id="paint3_linear_116:1151"
@@ -458,8 +414,8 @@ const ErrorPage = () => {
                 y2="141.95"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" />
-                <stop offset="1" stopColor="#4A6CF7" stopOpacity="0" />
+                <stop stopColor="#F35C7A" />
+                <stop offset="1" stopColor="#F35C7A" stopOpacity="0" />
               </linearGradient>
               <linearGradient
                 id="paint4_linear_116:1151"
@@ -469,8 +425,8 @@ const ErrorPage = () => {
                 y2="270.716"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" stopOpacity="0" />
-                <stop offset="1" stopColor="#4A6CF7" />
+                <stop stopColor="#F35C7A" stopOpacity="0" />
+                <stop offset="1" stopColor="#F35C7A" />
               </linearGradient>
               <linearGradient
                 id="paint5_linear_116:1151"
@@ -480,8 +436,8 @@ const ErrorPage = () => {
                 y2="247.947"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" />
-                <stop offset="1" stopColor="#4A6CF7" stopOpacity="0" />
+                <stop stopColor="#F35C7A" />
+                <stop offset="1" stopColor="#F35C7A" stopOpacity="0" />
               </linearGradient>
               <linearGradient
                 id="paint6_linear_116:1151"
@@ -491,8 +447,8 @@ const ErrorPage = () => {
                 y2="146.369"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" stopOpacity="0" />
-                <stop offset="1" stopColor="#4A6CF7" />
+                <stop stopColor="#F35C7A" stopOpacity="0" />
+                <stop offset="1" stopColor="#F35C7A" />
               </linearGradient>
               <linearGradient
                 id="paint7_linear_116:1151"
@@ -502,8 +458,8 @@ const ErrorPage = () => {
                 y2="166.552"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" />
-                <stop offset="1" stopColor="#4A6CF7" stopOpacity="0" />
+                <stop stopColor="#F35C7A" />
+                <stop offset="1" stopColor="#F35C7A" stopOpacity="0" />
               </linearGradient>
               <linearGradient
                 id="paint8_linear_116:1151"
@@ -513,8 +469,8 @@ const ErrorPage = () => {
                 y2="110.901"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" stopOpacity="0" />
-                <stop offset="1" stopColor="#4A6CF7" />
+                <stop stopColor="#F35C7A" stopOpacity="0" />
+                <stop offset="1" stopColor="#F35C7A" />
               </linearGradient>
               <linearGradient
                 id="paint9_linear_116:1151"
@@ -524,15 +480,15 @@ const ErrorPage = () => {
                 y2="32.2741"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" />
-                <stop offset="1" stopColor="#4A6CF7" stopOpacity="0" />
+                <stop stopColor="#F35C7A" />
+                <stop offset="1" stopColor="#F35C7A" stopOpacity="0" />
               </linearGradient>
             </defs>
           </svg>
         </div>
       </section>
     </>
-  );
-};
+  )
+}
 
-export default ErrorPage;
+export default ErrorPage

@@ -1,9 +1,9 @@
 import { FaCode, FaCloud, FaRobot, FaLink, FaLock, FaServer } from 'react-icons/fa';
-import { Feature } from "@/types/feature";
 import { TbDeviceAnalytics } from 'react-icons/tb'
 import { FaDraftingCompass } from 'react-icons/fa';      
 import { FaUserTie } from 'react-icons/fa';              
 import { FaChalkboardTeacher } from 'react-icons/fa'; 
+import { Feature } from '@/src/types/feature';
 
 const featuresData: Feature[] = [
   {

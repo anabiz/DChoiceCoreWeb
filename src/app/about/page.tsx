@@ -1,14 +1,16 @@
-import AboutSectionOne from "@/components/About/AboutSectionOne";
-import AboutSectionTwo from "@/components/About/AboutSectionTwo";
-import Breadcrumb from "@/components/Common/Breadcrumb";
+import AboutSectionOne from "@/src/components/About/AboutSectionOne"
+import AboutSectionTwo from "@/src/components/About/AboutSectionTwo"
+import Breadcrumb from "@/src/components/Common/Breadcrumb"
 
-import { Metadata } from "next";
+import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "About Us | DChoiceCore - Leading Technology Innovation Company",
-  description: "DChoiceCore is a premier technology company specializing in AI, cloud computing, cybersecurity, and digital transformation solutions for businesses worldwide.",
-  keywords: "about us, technology company, AI solutions, cloud services, cybersecurity, digital transformation, software development",
-};
+  description:
+    "DChoiceCore is a premier technology company specializing in AI, cloud computing, cybersecurity, and digital transformation solutions for businesses worldwide.",
+  keywords:
+    "about us, technology company, AI solutions, cloud services, cybersecurity, digital transformation, software development",
+}
 
 const AboutPage = () => {
   return (
@@ -20,7 +22,7 @@ const AboutPage = () => {
       <AboutSectionOne />
       <AboutSectionTwo />
     </>
-  );
-};
+  )
+}
 
-export default AboutPage;
+export default AboutPage

@@ -1,17 +1,17 @@
-"use client";
+"use client"
 
 const CareerHero = () => {
   const scrollToPositions = () => {
-    const positionsSection = document.getElementById('open-positions');
+    const positionsSection = document.getElementById("open-positions")
     if (positionsSection) {
-      positionsSection.scrollIntoView({ behavior: 'smooth' });
+      positionsSection.scrollIntoView({ behavior: "smooth" })
     }
-  };
+  }
 
   const scrollToCulture = () => {
     // This could scroll to a culture section if you create one
-    alert("Culture section coming soon! In the meantime, check out our About page.");
-  };
+    alert("Culture section coming soon! In the meantime, check out our About page.")
+  }
 
   return (
     <section className="py-16 md:py-20 lg:py-28">
@@ -22,26 +22,28 @@ const CareerHero = () => {
               Build Your Career in <span className="text-primary">Technology Innovation</span>
             </h1>
             <p className="text-lg text-body-color dark:text-body-color-dark mb-8 leading-relaxed">
-              Join a team that&apos;s transforming businesses through cutting-edge technology solutions. 
-              We&apos;re looking for passionate individuals who want to make an impact in AI, cloud computing, 
-              cybersecurity, and digital transformation.
+              Join a team that&apos;s transforming businesses through cutting-edge technology solutions. We&apos;re
+              looking for passionate individuals who want to make an impact in AI, cloud computing, cybersecurity, and
+              digital transformation.
             </p>
             <div className="flex flex-wrap gap-4">
-              <button 
+              <button
                 onClick={scrollToPositions}
-                className="bg-primary text-white px-8 py-3 rounded-lg font-medium hover:bg-primary/90 transition-colors"
+                style={{ backgroundColor: '#F35C7A' }}
+                className="text-white px-8 py-3 rounded-lg font-medium hover:opacity-90 transition-opacity"
               >
                 View Open Positions
               </button>
-              <button 
+              <button
                 onClick={scrollToCulture}
-                className="border border-primary text-primary px-8 py-3 rounded-lg font-medium hover:bg-primary hover:text-white transition-colors"
+                style={{ backgroundColor: '#F35C7A', opacity: 0.8 }}
+                className="hover:opacity-100 text-white px-8 py-3 rounded-lg font-medium transition-opacity"
               >
                 Learn About Our Culture
               </button>
             </div>
           </div>
-          
+
           <div className="lg:w-1/2">
             <div className="relative">
               <div className="bg-primary/10 rounded-2xl p-8">
@@ -69,7 +71,7 @@ const CareerHero = () => {
         </div>
       </div>
     </section>
-  );
-};
+  )
+}
 
-export default CareerHero;
+export default CareerHero

@@ -1,12 +1,12 @@
-import Link from "next/link";
+import Link from "next/link"
 
-import { Metadata } from "next";
+import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Sign In Page | Free Next.js Template for Startup and SaaS",
   description: "This is Sign In Page for Startup Nextjs Template",
   // other metadata
-};
+}
 
 const SigninPage = () => {
   return (
@@ -24,13 +24,7 @@ const SigninPage = () => {
                 </p>
                 <button className="border-stroke dark:text-body-color-dark dark:shadow-two text-body-color hover:border-primary hover:bg-primary/5 hover:text-primary dark:hover:border-primary dark:hover:bg-primary/5 dark:hover:text-primary mb-6 flex w-full items-center justify-center rounded-xs border bg-[#f8f8f8] px-6 py-3 text-base outline-hidden transition-all duration-300 dark:border-transparent dark:bg-[#2C303B] dark:hover:shadow-none">
                   <span className="mr-3">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 20 20"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <g clipPath="url(#clip0_95:967)">
                         <path
                           d="M20.0001 10.2216C20.0122 9.53416 19.9397 8.84776 19.7844 8.17725H10.2042V11.8883H15.8277C15.7211 12.539 15.4814 13.1618 15.1229 13.7194C14.7644 14.2769 14.2946 14.7577 13.7416 15.1327L13.722 15.257L16.7512 17.5567L16.961 17.5772C18.8883 15.8328 19.9997 13.266 19.9997 10.2216"
@@ -82,10 +76,7 @@ const SigninPage = () => {
                 </div>
                 <form>
                   <div className="mb-8">
-                    <label
-                      htmlFor="email"
-                      className="text-dark mb-3 block text-sm dark:text-white"
-                    >
+                    <label htmlFor="email" className="text-dark mb-3 block text-sm dark:text-white">
                       Your Email
                     </label>
                     <input
@@ -96,10 +87,7 @@ const SigninPage = () => {
                     />
                   </div>
                   <div className="mb-8">
-                    <label
-                      htmlFor="password"
-                      className="text-dark mb-3 block text-sm dark:text-white"
-                    >
+                    <label htmlFor="password" className="text-dark mb-3 block text-sm dark:text-white">
                       Your Password
                     </label>
                     <input
@@ -116,11 +104,7 @@ const SigninPage = () => {
                         className="text-body-color flex cursor-pointer items-center text-sm font-medium select-none"
                       >
                         <div className="relative">
-                          <input
-                            type="checkbox"
-                            id="checkboxLabel"
-                            className="sr-only"
-                          />
+                          <input type="checkbox" id="checkboxLabel" className="sr-only" />
                           <div className="box border-body-color/20 mr-4 flex h-5 w-5 items-center justify-center rounded-sm border dark:border-white/10">
                             <span className="opacity-0">
                               <svg
@@ -132,8 +116,8 @@ const SigninPage = () => {
                               >
                                 <path
                                   d="M10.0915 0.951972L10.0867 0.946075L10.0813 0.940568C9.90076 0.753564 9.61034 0.753146 9.42927 0.939309L4.16201 6.22962L1.58507 3.63469C1.40401 3.44841 1.11351 3.44879 0.932892 3.63584C0.755703 3.81933 0.755703 4.10875 0.932892 4.29224L0.932878 4.29225L0.934851 4.29424L3.58046 6.95832C3.73676 7.11955 3.94983 7.2 4.1473 7.2C4.36196 7.2 4.55963 7.11773 4.71406 6.9584L10.0468 1.60234C10.2436 1.4199 10.2421 1.1339 10.0915 0.951972ZM4.2327 6.30081L4.2317 6.2998C4.23206 6.30015 4.23237 6.30049 4.23269 6.30082L4.2327 6.30081Z"
-                                  fill="#3056D3"
-                                  stroke="#3056D3"
+                                  fill="#F35C7A"
+                                  stroke="#F35C7A"
                                   strokeWidth="0.4"
                                 />
                               </svg>
@@ -144,16 +128,16 @@ const SigninPage = () => {
                       </label>
                     </div>
                     <div>
-                      <a
-                        href="#0"
-                        className="text-primary text-sm font-medium hover:underline"
-                      >
+                      <a href="#0" className="text-primary text-sm font-medium hover:underline">
                         Forgot Password?
                       </a>
                     </div>
                   </div>
                   <div className="mb-6">
-                    <button className="shadow-submit dark:shadow-submit-dark bg-primary hover:bg-primary/90 flex w-full items-center justify-center rounded-xs px-9 py-4 text-base font-medium text-white duration-300">
+                    <button
+                      className="shadow-submit dark:shadow-submit-dark flex w-full items-center justify-center rounded-xs px-9 py-4 text-base font-medium text-white duration-300"
+                      style={{ backgroundColor: "#F35C7A" }}
+                    >
                       Sign in
                     </button>
                   </div>
@@ -169,13 +153,7 @@ const SigninPage = () => {
           </div>
         </div>
         <div className="absolute top-0 left-0 z-[-1]">
-          <svg
-            width="1440"
-            height="969"
-            viewBox="0 0 1440 969"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
+          <svg width="1440" height="969" viewBox="0 0 1440 969" fill="none" xmlns="http://www.w3.org/2000/svg">
             <mask
               id="mask0_95:1005"
               style={{ maskType: "alpha" }}
@@ -208,8 +186,8 @@ const SigninPage = () => {
                 y2="453.581"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" />
-                <stop offset="1" stopColor="#4A6CF7" stopOpacity="0" />
+                <stop stopColor="#F35C7A" />
+                <stop offset="1" stopColor="#F35C7A" stopOpacity="0" />
               </linearGradient>
               <linearGradient
                 id="paint1_linear_95:1005"
@@ -219,15 +197,15 @@ const SigninPage = () => {
                 y2="1192.04"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stopColor="#4A6CF7" />
-                <stop offset="1" stopColor="#4A6CF7" stopOpacity="0" />
+                <stop stopColor="#F35C7A" />
+                <stop offset="1" stopColor="#F35C7A" stopOpacity="0" />
               </linearGradient>
             </defs>
           </svg>
         </div>
       </section>
     </>
-  );
-};
+  )
+}
 
-export default SigninPage;
+export default SigninPage

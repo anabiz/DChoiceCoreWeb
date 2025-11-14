@@ -1,42 +1,42 @@
-"use client";
-import Image from "next/image";
-import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
-import ThemeToggler from "./ThemeToggler";
-import menuData from "./menuData";
+"use client"
+import Image from "next/image"
+import Link from "next/link"
+import { usePathname } from "next/navigation"
+import { useEffect, useState } from "react"
+import ThemeToggler from "./ThemeToggler"
+import menuData from "./menuData"
 
 const Header = () => {
   // Navbar toggle
-  const [navbarOpen, setNavbarOpen] = useState(false);
+  const [navbarOpen, setNavbarOpen] = useState(false)
   const navbarToggleHandler = () => {
-    setNavbarOpen(!navbarOpen);
-  };
+    setNavbarOpen(!navbarOpen)
+  }
 
   // Sticky Navbar
-  const [sticky, setSticky] = useState(false);
+  const [sticky, setSticky] = useState(false)
   const handleStickyNavbar = () => {
     if (window.scrollY >= 80) {
-      setSticky(true);
+      setSticky(true)
     } else {
-      setSticky(false);
+      setSticky(false)
     }
-  };
+  }
   useEffect(() => {
-    window.addEventListener("scroll", handleStickyNavbar);
-  });
+    window.addEventListener("scroll", handleStickyNavbar)
+  })
 
   // submenu handler
-  const [openIndex, setOpenIndex] = useState(-1);
-  const handleSubmenu = (index) => {
+  const [openIndex, setOpenIndex] = useState(-1)
+  const handleSubmenu = (index:number) => {
     if (openIndex === index) {
-      setOpenIndex(-1);
+      setOpenIndex(-1)
     } else {
-      setOpenIndex(index);
+      setOpenIndex(index)
     }
-  };
+  }
 
-  const usePathName = usePathname();
+  const usePathName = usePathname()
 
   return (
     <>
@@ -50,12 +50,7 @@ const Header = () => {
         <div className="container">
           <div className="relative -mx-4 flex items-center justify-between">
             <div className="w-60 max-w-full px-4 xl:mr-12">
-              <Link
-                href="/"
-                className={`header-logo block w-full ${
-                  sticky ? "py-5 lg:py-2" : "py-8"
-                } `}
-              >
+              <Link href="/" className={`header-logo block w-full ${sticky ? "py-5 lg:py-2" : "py-8"} `}>
                 <Image
                   src="/images/logo/logo-2.svg"
                   alt="logo"
@@ -99,13 +94,11 @@ const Header = () => {
                 <nav
                   id="navbarCollapse"
                   className={`navbar border-body-color/50 dark:border-body-color/20 dark:bg-dark absolute right-0 z-30 w-[250px] rounded border-[.5px] bg-white px-6 py-4 duration-300 lg:visible lg:static lg:w-auto lg:border-none lg:!bg-transparent lg:p-0 lg:opacity-100 ${
-                    navbarOpen
-                      ? "visibility top-full opacity-100"
-                      : "invisible top-[120%] opacity-0"
+                    navbarOpen ? "visibility top-full opacity-100" : "invisible top-[120%] opacity-0"
                   }`}
                 >
                   <ul className="block lg:flex lg:space-x-12">
-                    {menuData.map((menuItem, index) => (
+                    {menuData.map((menuItem: any, index: number) => (
                       <li key={index} className="group relative">
                         {menuItem.path ? (
                           <Link
@@ -141,7 +134,7 @@ const Header = () => {
                                 openIndex === index ? "block" : "hidden"
                               }`}
                             >
-                              {menuItem.submenu.map((submenuItem, index) => (
+                              {menuItem.submenu.map(( submenuItem: any, index: number) => (
                                 <Link
                                   href={submenuItem.path}
                                   key={index}
@@ -167,9 +160,10 @@ const Header = () => {
                 </Link> */}
                 <Link
                   href="/contact"
-                  className="ease-in-up shadow-btn hover:shadow-btn-hover bg-primary hover:bg-primary/90 hidden rounded-xs px-8 py-3 text-base font-medium text-white transition duration-300 md:block md:px-9 lg:px-6 xl:px-9"
+                  className="ease-in-up shadow-btn hover:shadow-btn-hover hidden rounded-xs px-8 py-3 text-base font-medium text-white transition duration-300 md:block md:px-9 lg:px-6 xl:px-9"
+                  style={{ backgroundColor: "#F35C7A" }}
                 >
-                   Contact Us
+                  Contact Us
                 </Link>
                 <div>
                   <ThemeToggler />
@@ -180,7 +174,7 @@ const Header = () => {
         </div>
       </header>
     </>
-  );
-};
+  )
+}
 
-export default Header;
+export default Header

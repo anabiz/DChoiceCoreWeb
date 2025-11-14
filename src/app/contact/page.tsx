@@ -1,13 +1,14 @@
-import Breadcrumb from "@/components/Common/Breadcrumb";
-import Contact from "@/components/Contact";
+import Breadcrumb from "@/src/components/Common/Breadcrumb"
+import Contact from "@/src/components/Contact"
 
-import { Metadata } from "next";
+import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Contact Us | DChoiceCore - Get in Touch with Our Experts",
-  description: "Have questions about our technology services? Contact our team for consultations on AI, cloud computing, cybersecurity, and digital transformation solutions.",
+  description:
+    "Have questions about our technology services? Contact our team for consultations on AI, cloud computing, cybersecurity, and digital transformation solutions.",
   keywords: "contact, technology consulting, AI solutions, cloud services, cybersecurity, software development",
-};
+}
 
 const ContactPage = () => {
   return (
@@ -19,7 +20,7 @@ const ContactPage = () => {
 
       <Contact />
     </>
-  );
-};
+  )
+}
 
-export default ContactPage;
+export default ContactPage

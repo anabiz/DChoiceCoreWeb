@@ -1,4 +1,4 @@
-import { Blog } from "@/types/blog";
+import type { Blog } from "@/src/types/blog"
 
 const blogData: Blog[] = [
   {
@@ -85,6 +85,6 @@ const blogData: Blog[] = [
     tags: ["B2B Integration"],
     publishDate: "February 15, 2024",
   },
-];
+]
 
-export default blogData;
+export default blogData

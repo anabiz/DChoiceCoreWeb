@@ -1,20 +1,21 @@
-import AboutSectionOne from "@/components/About/AboutSectionOne";
-import AboutSectionTwo from "@/components/About/AboutSectionTwo";
-import Blog from "@/components/Blog";
-import Brands from "@/components/Brands";
-import ScrollUp from "@/components/Common/ScrollUp";
-import Contact from "@/components/Contact";
-import Features from "@/components/Features";
-import Hero from "@/components/Hero";
-import Testimonials from "@/components/Testimonials";
-import Video from "@/components/Video";
-import { Metadata } from "next";
+import AboutSectionOne from "@/src/components/About/AboutSectionOne"
+import AboutSectionTwo from "@/src/components/About/AboutSectionTwo"
+import Brands from "@/src/components/Brands"
+import ScrollUp from "@/src/components/Common/ScrollUp"
+import Contact from "@/src/components/Contact"
+import Features from "@/src/components/Features"
+import Hero from "@/src/components/Hero"
+import Testimonials from "@/src/components/Testimonials"
+import Video from "@/src/components/Video"
+import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "DChoiceCore | Innovative AI Technology Solutions for Enterprises",
-  description: "Comprehensive technology services including AI & Data Science, Cloud Infrastructure, Cybersecurity, Software Engineering, B2B Integrations, IoT Solutions, and Digital Transformation.",
-  keywords: "technology solutions, AI, cloud computing, cybersecurity, software development, digital transformation, enterprise technology",
-};
+  description:
+    "Comprehensive technology services including AI & Data Science, Cloud Infrastructure, Cybersecurity, Software Engineering, B2B Integrations, IoT Solutions, and Digital Transformation.",
+  keywords:
+    "technology solutions, AI, cloud computing, cybersecurity, software development, digital transformation, enterprise technology",
+}
 
 export default function Home() {
   return (
@@ -23,13 +24,12 @@ export default function Home() {
       <Hero />
       <Features />
       <Video />
-      {/* <Brands /> */}
+      <Brands />
       <AboutSectionOne />
       <AboutSectionTwo />
       <Testimonials />
       {/* <Pricing /> */}
-      <Blog />
       <Contact />
     </>
-  );
+  )
 }

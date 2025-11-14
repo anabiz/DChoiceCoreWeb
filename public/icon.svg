@@ -1,0 +1,36 @@
+<svg width="200" height="50" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon: Stylized D with circuit/tech elements -->
+  <g>
+    <!-- Using darker brand color shade for better contrast on light background -->
+    <path d="M10 8C10 5.79086 11.7909 4 14 4H20C29.9411 4 38 12.0589 38 22V28C38 37.9411 29.9411 46 20 46H14C11.7909 46 10 44.2091 10 42V8Z" 
+          fill="url(#gradient1)" stroke="#D63E5F" stroke-width="1.5"/>
+    
+    <!-- Circuit lines inside D -->
+    <path d="M18 15H28M18 22H28M18 29H28M18 35H25" 
+          stroke="#D63E5F" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- Circuit nodes -->
+    <circle cx="18" cy="15" r="2" fill="#D63E5F"/>
+    <circle cx="28" cy="15" r="2" fill="#D63E5F"/>
+    <circle cx="18" cy="22" r="2" fill="#D63E5F"/>
+    <circle cx="28" cy="22" r="2" fill="#D63E5F"/>
+    <circle cx="18" cy="29" r="2" fill="#D63E5F"/>
+    <circle cx="28" cy="29" r="2" fill="#D63E5F"/>
+    <circle cx="18" cy="35" r="2" fill="#D63E5F"/>
+    <circle cx="25" cy="35" r="2" fill="#D63E5F"/>
+  </g>
+  
+  <!-- Using darker brand shade for text for better readability on light background -->
+  <text x="48" y="33" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#C7274B">
+    DChoiceCore
+  </text>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="gradient1" x1="10" y1="4" x2="38" y2="46" gradientUnits="userSpaceOnUse">
+      <!-- Using softer gradient with brand color tints -->
+      <stop offset="0%" stop-color="#FED7E1"/>
+      <stop offset="100%" stop-color="#FBB6C8"/>
+    </linearGradient>
+  </defs>
+</svg>

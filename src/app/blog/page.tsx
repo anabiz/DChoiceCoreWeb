@@ -1,12 +1,13 @@
-import SingleBlog from "@/components/Blog/SingleBlog";
-import blogData from "@/components/Blog/blogData";
-import Breadcrumb from "@/components/Common/Breadcrumb";
-import { Metadata } from "next";
+import SingleBlog from "@/src/components/Blog/SingleBlog"
+import blogData from "@/src/components/Blog/blogData"
+import Breadcrumb from "@/src/components/Common/Breadcrumb"
+import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "Technology Insights & Updates | DChoiceCore",
-  description: "Stay informed with the latest trends, innovations, and best practices in software development, AI, cloud computing, and cybersecurity.",
-};
+  description:
+    "Stay informed with the latest trends, innovations, and best practices in software development, AI, cloud computing, and cybersecurity.",
+}
 
 const Blog = () => {
   return (
@@ -23,16 +24,16 @@ const Blog = () => {
             <button className="bg-primary text-white px-6 py-2 rounded-lg text-sm font-medium transition-colors">
               All Topics
             </button>
-            <button className="bg-gray-100 hover:bg-gray-200 dark:bg-dark dark:hover:bg-gray-800 px-6 py-2 rounded-lg text-sm font-medium transition-colors">
+            <button className="bg-primary/80 hover:bg-primary text-white px-6 py-2 rounded-lg text-sm font-medium transition-colors">
               AI & Data Science
             </button>
-            <button className="bg-gray-100 hover:bg-gray-200 dark:bg-dark dark:hover:bg-gray-800 px-6 py-2 rounded-lg text-sm font-medium transition-colors">
+            <button className="bg-primary/80 hover:bg-primary text-white px-6 py-2 rounded-lg text-sm font-medium transition-colors">
               Cloud Computing
             </button>
-            <button className="bg-gray-100 hover:bg-gray-200 dark:bg-dark dark:hover:bg-gray-800 px-6 py-2 rounded-lg text-sm font-medium transition-colors">
+            <button className="bg-primary/80 hover:bg-primary text-white px-6 py-2 rounded-lg text-sm font-medium transition-colors">
               Cybersecurity
             </button>
-            <button className="bg-gray-100 hover:bg-gray-200 dark:bg-dark dark:hover:bg-gray-800 px-6 py-2 rounded-lg text-sm font-medium transition-colors">
+            <button className="bg-primary/80 hover:bg-primary text-white px-6 py-2 rounded-lg text-sm font-medium transition-colors">
               DevOps
             </button>
           </div>
@@ -47,33 +48,31 @@ const Blog = () => {
           {/* Pagination */}
           <div className="mt-16 flex justify-center">
             <nav className="flex items-center space-x-2">
-              <button className="bg-gray-100 hover:bg-primary hover:text-white dark:bg-dark dark:hover:bg-primary flex h-10 w-10 items-center justify-center rounded-md text-sm font-medium transition-colors">
+              <button className="bg-primary/80 hover:bg-primary text-white flex h-10 w-10 items-center justify-center rounded-md text-sm font-medium transition-colors">
                 <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
                 </svg>
               </button>
-              
+
               <button className="bg-primary text-white flex h-10 w-10 items-center justify-center rounded-md text-sm font-medium">
                 1
               </button>
-              
-              <button className="bg-gray-100 hover:bg-primary hover:text-white dark:bg-dark dark:hover:bg-primary flex h-10 w-10 items-center justify-center rounded-md text-sm font-medium transition-colors">
+
+              <button className="bg-primary/80 hover:bg-primary text-white flex h-10 w-10 items-center justify-center rounded-md text-sm font-medium transition-colors">
                 2
               </button>
-              
-              <button className="bg-gray-100 hover:bg-primary hover:text-white dark:bg-dark dark:hover:bg-primary flex h-10 w-10 items-center justify-center rounded-md text-sm font-medium transition-colors">
+
+              <button className="bg-primary/80 hover:bg-primary text-white flex h-10 w-10 items-center justify-center rounded-md text-sm font-medium transition-colors">
                 3
               </button>
-              
-              <span className="flex h-10 w-10 items-center justify-center text-sm text-gray-500">
-                ...
-              </span>
-              
-              <button className="bg-gray-100 hover:bg-primary hover:text-white dark:bg-dark dark:hover:bg-primary flex h-10 w-10 items-center justify-center rounded-md text-sm font-medium transition-colors">
+
+              <span className="flex h-10 w-10 items-center justify-center text-sm text-gray-500">...</span>
+
+              <button className="bg-primary/80 hover:bg-primary text-white flex h-10 w-10 items-center justify-center rounded-md text-sm font-medium transition-colors">
                 8
               </button>
-              
-              <button className="bg-gray-100 hover:bg-primary hover:text-white dark:bg-dark dark:hover:bg-primary flex h-10 w-10 items-center justify-center rounded-md text-sm font-medium transition-colors">
+
+              <button className="bg-primary/80 hover:bg-primary text-white flex h-10 w-10 items-center justify-center rounded-md text-sm font-medium transition-colors">
                 <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
@@ -103,7 +102,7 @@ const Blog = () => {
         </div>
       </section>
     </>
-  );
-};
+  )
+}
 
-export default Blog;
+export default Blog
