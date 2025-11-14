@@ -4,7 +4,7 @@ import Header from "@/src/components/Header"
 import ScrollToTop from "@/src/components/ScrollToTop"
 import { Inter } from 'next/font/google'
 import "../styles/index.css"
-import { Toaster } from "@/components11/ui/toaster"
+import { Toaster } from "@/src/components/Common/toaster"
 
 const inter = Inter({ subsets: ["latin"] })
 
