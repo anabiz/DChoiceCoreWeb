@@ -74,16 +74,16 @@ const Footer = () => {
                       </svg>
                       <div>
                         <a
-                          href="tel:09066119090"
+                          href="tel:+2349066119090"
                           className="block duration-300 hover:text-primary dark:hover:text-primary"
                         >
-                          09066119090
+                          +234 906 611 9090
                         </a>
                         <a
-                          href="tel:08126099207"
+                          href="tel:+2348126099207"
                           className="block duration-300 hover:text-primary dark:hover:text-primary"
                         >
-                          08126099207
+                          +234 812 609 9207
                         </a>
                       </div>
                     </div>
